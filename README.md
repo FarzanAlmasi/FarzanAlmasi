@@ -148,19 +148,21 @@ I combine design thinking, visual creativity, and modern web technologies to bui
 
 ---
 
+
 ## ✦ GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=FarzanAlmasi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub stats"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=FarzanAlmasi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub stats"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FarzanAlmasi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=FarzanAlmasi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/>
 
 <br/><br/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=FarzanAlmasi&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
 </div>
+
 <div align="center">
   <img
     src="https://raw.githubusercontent.com/FarzanAlmasi/FarzanAlmasi/output/github-contribution-grid-snake-dark.svg"
@@ -168,7 +170,9 @@ I combine design thinking, visual creativity, and modern web technologies to bui
     alt="GitHub Contribution Snake"
   />
 </div>
+
 ---
+
 
 ## ✦ CONTRIBUTION ACTIVITY
 
