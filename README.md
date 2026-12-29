@@ -164,27 +164,37 @@ Exploring AI-powered creative processes and productivity.
 
 ---
 
+
 ## ✦ FEATURED PROJECTS
 
 <div align="center">
 
 <a href="https://github.com/FarzanAlmasi/barbershop">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=FarzanAlmasi&repo=barbershop&theme=tokyonight&hide_border=true" width="85%" alt="Barbershop Project"/>
+  <img
+    src="https://opengraph.githubassets.com/1/FarzanAlmasi/barbershop"
+    width="85%"
+    alt="Barbershop GitHub Repository"
+  />
 </a>
 
 <br/><br/>
+
+<a href="https://github.com/FarzanAlmasi/barbershop">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 <a href="https://github.com/FarzanAlmasi?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ALL%20PROJECTS-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<sub>More creative projects coming soon...</sub>
+<sub>More creative projects coming soon 💜</sub>
 
 </div>
 
 ---
+
 
 ## ✦ GITHUB ANALYTICS
 
