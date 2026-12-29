@@ -1,36 +1,40 @@
- <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10002B,35:7F00FF,70:3B82F6,100:00D4AA&height=240&section=header&text=FARZAN%20ALMASI&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=CREATIVE%20FRONTEND%20DESIGNER%20%2F%20WORDPRESS%20DEVELOPER&descSize=13&descAlignY=60&animation=fadeIn" width="100%" alt="Farzan Almasi banner"/>
 
-  <br/>
+<div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Designing+Digital+Experiences+%E2%9C%A8;Crafting+Creative+Websites+%F0%9F%8E%A8;WordPress+%26+Elementor+Developer+%F0%9F%9A%80;Exploring+the+Future+with+AI+%F0%9F%A4%96" alt="Typing introduction"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:6D28D9,50:9333EA,100:06B6D4&text=FARZAN%20ALMASI&fontColor=FFFFFF&fontSize=48&fontAlignY=42&desc=CREATIVE%20FRONTEND%20DESIGNER%20%7C%20WORDPRESS%20DEVELOPER&descSize=13&descAlignY=62&animation=fadeIn" width="100%" alt="Farzan Almasi Banner"/>
 
-  <br/><br/>
+<br/>
 
-  <a href="https://devalmas.ir"><img src="https://img.shields.io/badge/PORTFOLIO-Devalmas-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://github.com/FarzanAlmasi"><img src="https://img.shields.io/badge/GITHUB-FarzanAlmasi-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="mailto:farzanalmasi81@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-EC4899?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://devalmas.ir">
+  <img src="https://img.shields.io/badge/PORTFOLIO-Devalmas-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://github.com/FarzanAlmasi">
+  <img src="https://img.shields.io/badge/GITHUB-Farzan%20Almasi-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://t.me/farzan_almas">
+  <img src="https://img.shields.io/badge/TELEGRAM-CONNECT-229ED9?style=for-the-badge&logo=telegram&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Designing+Digital+Experiences;Building+Creative+WordPress+Websites;Exploring+AI+%26+Frontend+Development;Turning+Ideas+Into+Reality" alt="Typing SVG"/>
 
 </div>
 
 ---
 
-<div align="center">
+## ✦ ABOUT ME
 
-### ✦ ABOUT ME
-
-**Hey, I'm Farzan!** 👋
+Hey, I'm **Farzan**! 👋
 
 A creative Frontend Designer and WordPress Developer passionate about transforming ideas into beautiful digital experiences.
 
 I combine design thinking, visual creativity, and modern web technologies to build websites that look great and work beautifully.
 
-</div>
-
 - 🎨 Creative Frontend & UI Design
 - 🌐 WordPress & Elementor Pro Development
 - 🛒 WooCommerce & E-commerce Experiences
-- 🧩 SEO & Website Optimization
+- 🚀 SEO & Website Optimization
 - 🤖 AI-powered Creative Workflows
 - ✨ Always experimenting, learning, and creating.
 
@@ -72,6 +76,7 @@ I combine design thinking, visual creativity, and modern web technologies to bui
 - Claude Desktop
 - AI-assisted Design
 - Creative AI Workflows
+- Automation Exploration
 
 </td>
 <td width="50%" valign="top">
@@ -82,6 +87,7 @@ I combine design thinking, visual creativity, and modern web technologies to bui
 - Adobe XD
 - Elementor
 - WordPress
+- Visual Design Tools
 
 </td>
 </tr>
@@ -95,38 +101,64 @@ I combine design thinking, visual creativity, and modern web technologies to bui
 
 ### Development
 
-<img src="https://skillicons.dev/icons?i=html,css,wordpress,git,github,vscode&theme=dark" alt="Development tools"/>
-
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,wordpress,git,github,vscode&theme=dark" alt="Development Skills"/>
 
 ### Design & Creative Tools
 
-<img src="https://skillicons.dev/icons?i=figma,xd&theme=dark" alt="Design tools"/>
-
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=figma,xd,ps,ai&theme=dark" alt="Design Tools"/>
 
 ### Platforms & Technologies
 
-<img src="https://img.shields.io/badge/Elementor-Pro-92003B?style=for-the-badge&logo=elementor&logoColor=white"/>
-<img src="https://img.shields.io/badge/WooCommerce-Ecommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white"/>
-<img src="https://img.shields.io/badge/ChatGPT-AI-74AA9C?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude-AI-D97757?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white"/>
+<img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white"/>
+<img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-CC785C?style=for-the-badge&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/SEO-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
 
 </div>
 
 ---
 
-## ✦ CURRENTLY EXPLORING
+## ✦ CURRENTLY BUILDING
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚀 Devalmas
+
+Building my personal brand and creative portfolio.
+
+<img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-8B5CF6?style=flat-square"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 AI Workflows
+
+Exploring AI-powered creative processes and productivity.
+
+<img src="https://img.shields.io/badge/STATUS-EXPLORING-06B6D4?style=flat-square"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+## ✦ LEARNING & EXPLORING
 
 <div align="center">
 
-| 🚀 Focus | ✨ Goal |
-|:---|:---|
-| Creative Web Design | Better digital experiences |
-| WordPress & Elementor | Advanced website building |
-| AI Workflows | Smarter creative processes |
-| Frontend Development | Expanding technical skills |
-| Personal Branding | Building the Devalmas identity |
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Advanced%20CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/Frontend%20Development-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI%20Workflows-10A37F?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+
+<br/><br/>
+
+*Always learning. Always experimenting. Always building.*
 
 </div>
 
@@ -137,52 +169,54 @@ I combine design thinking, visual creativity, and modern web technologies to bui
 <div align="center">
 
 <a href="https://github.com/FarzanAlmasi/barbershop">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=FarzanAlmasi&repo=barbershop&theme=tokyonight&hide_border=true" alt="Barbershop repository"/>
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=FarzanAlmasi&repo=barbershop&theme=tokyonight&hide_border=true" width="85%" alt="Barbershop Project"/>
 </a>
 
-<br/>
+<br/><br/>
 
-**More creative projects coming soon...**
+<a href="https://github.com/FarzanAlmasi?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<sub>More creative projects coming soon...</sub>
 
 </div>
 
 ---
-
 
 ## ✦ GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=FarzanAlmasi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub stats"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=FarzanAlmasi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=FarzanAlmasi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=FarzanAlmasi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=FarzanAlmasi&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=FarzanAlmasi&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
-</div>
-
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/FarzanAlmasi/FarzanAlmasi/output/github-contribution-grid-snake-dark.svg"
-    width="100%"
-    alt="GitHub Contribution Snake"
-  />
 </div>
 
 ---
-
 
 ## ✦ CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=FarzanAlmasi&bg_color=1a1033&color=A78BFA&line=00D4AA&point=EC4899&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=FarzanAlmasi&bg_color=0d1117&color=A78BFA&line=06B6D4&point=EC4899&area=true&hide_border=true&custom_title=Farzan%20Almasi's%20Contribution%20Graph" width="100%" alt="Contribution Activity"/>
 
-<br/><br/>
+</div>
 
-<img src="https://raw.githubusercontent.com/FarzanAlmasi/FarzanAlmasi/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
+---
+
+## ✦ CONTRIBUTION SNAKE
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/FarzanAlmasi/FarzanAlmasi/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
 </div>
 
@@ -192,18 +226,25 @@ I combine design thinking, visual creativity, and modern web technologies to bui
 
 <div align="center">
 
-<a href="https://t.me/farzan_almas"><img src="https://img.shields.io/badge/Telegram-Connect-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-<a href="https://instagram.com/farzan_almas"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/farzan-almasi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://devalmas.ir"><img src="https://img.shields.io/badge/Website-Visit-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<a href="mailto:farzanalmasi81@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://t.me/farzan_almas">
+  <img src="https://img.shields.io/badge/Telegram-Connect-229ED9?style=for-the-badge&logo=telegram&logoColor=white"/>
+</a>
+<a href="https://www.instagram.com/farzan_almas/">
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/farzan-almasi/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://devalmas.ir">
+  <img src="https://img.shields.io/badge/Website-Visit-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
 <br/><br/>
 
-**Open to creative ideas, collaborations, and exciting opportunities.**
+Open to creative ideas, collaboration, and exciting opportunities.
 
 ### Thanks for stopping by! 💜
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4AA,35:3B82F6,70:7F00FF,100:10002B&height=130&section=footer" width="100%" alt="Footer banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:9333EA,100:06B6D4&height=120&section=footer" width="100%" alt="Footer"/>
 
 </div>
