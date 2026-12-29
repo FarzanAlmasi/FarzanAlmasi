@@ -161,7 +161,13 @@ I combine design thinking, visual creativity, and modern web technologies to bui
 <img width="75%" src="https://streak-stats.demolab.com?user=FarzanAlmasi&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
 </div>
-
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/FarzanAlmasi/FarzanAlmasi/output/github-contribution-grid-snake-dark.svg"
+    width="100%"
+    alt="GitHub Contribution Snake"
+  />
+</div>
 ---
 
 ## ✦ CONTRIBUTION ACTIVITY
